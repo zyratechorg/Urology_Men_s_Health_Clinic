@@ -15,6 +15,29 @@
 </head>
 <body>
 
+  <!-- Top Utility & Emergency Medical Notice Bar -->
+  <div class="site-top-bar">
+    <div class="container top-bar-container">
+      <div class="top-bar-left">
+        <span class="emergency-badge">URGENT CARE</span>
+        <span class="top-bar-text top-bar-alert-text">24/7 Acute Urology Helpline &amp; Same-Day Confidential Consultations</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="tel:+910000000000" class="top-bar-link" aria-label="Call Confidential Helpline">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Helpline: +91 00000 00000</span>
+        </a>
+        <span class="top-bar-divider">|</span>
+        <span class="top-bar-text top-bar-hours">Mon – Sat (9am – 6pm)</span>
+        <span class="top-bar-divider desktop-only">|</span>
+        <a href="#appointment-modal" class="top-bar-urgent-btn desktop-only" data-open-modal="appointment-modal" data-modal-intent="Book Appointment">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span>Book Urgent Visit</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
   <!-- Header & Navbar -->
   <header class="site-header">
     <div class="container header-container">
@@ -26,7 +49,6 @@
         </svg>
         <div class="brand-text">
           <span class="brand-name">VITALIS</span>
-          <span class="brand-tagline">UROLOGY • MEN'S HEALTH</span>
         </div>
       </a>
 
@@ -44,8 +66,8 @@
       <div class="header-actions">
         <button class="control-btn theme-toggle-btn" aria-label="Toggle Theme"></button>
         <button class="control-btn rtl-toggle-btn" aria-label="Toggle Layout Direction">RTL</button>
-        <button class="btn btn-primary" data-open-modal="appointment-modal">
-          <span>Confidential Appointment</span>
+        <button class="btn btn-primary" data-open-modal="appointment-modal" data-modal-intent="Book Appointment">
+          <span>Book Appointment</span>
           <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </button>
         <button class="hamburger-btn" aria-label="Open Navigation Drawer">
@@ -98,7 +120,7 @@
        ========================================== -->
   <section class="hero-section page-hero-section">
     <div class="hero-bg-wrapper">
-      <img src="assets/images/20.png" onerror="this.src='assets/images/confidential-consultation.jpg'" alt="Confidential Consultation Desk" class="hero-bg-img">
+      <img src="assets/images/confidential-consultation.jpg" alt="Confidential Consultation Desk" class="hero-bg-img">
     </div>
 
     <div class="container hero-content reveal-on-scroll">
@@ -207,7 +229,7 @@
         <!-- Info Card Section -->
         <div>
           <div class="contact-info-card">
-            <h3 class="contact-info-title">VITALIS UROLOGY</h3>
+            <h3 class="contact-info-title">VITALIS</h3>
             <p class="contact-info-subtitle">
               SPECIALIST CLINIC FOR MEN'S HEALTH
             </p>
@@ -376,6 +398,13 @@
             title="VITALIS Clinic Google Location Map">
           </iframe>
         </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+          <button class="btn btn-primary" data-open-modal="appointment-modal" data-modal-intent="Book Appointment">
+            <span>Book In-Person Appointment</span>
+            <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
       </div>
     </div>
   </section>
@@ -472,6 +501,33 @@
           </div>
         </details>
       </div>
+
+      <div style="text-align: center; margin-top: 2.5rem;">
+        <button class="btn btn-secondary" data-open-modal="appointment-modal" data-modal-intent="Enquire Now">
+          <span>Have Other Questions? Enquire Now</span>
+          <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT PAGE — CLOSING FINAL CTA
+       ========================================== -->
+  <section class="final-cta-section">
+    <div class="container final-cta-container reveal-on-scroll">
+      <div class="eyebrow" style="color: var(--color-secondary); margin-bottom: 0.75rem;">TAKE THE NEXT STEP</div>
+      <h2>Prioritize Your Urological & Men's Health Today.</h2>
+      <p>
+        Experience discreet, senior-level clinical care in a comfortable executive environment. Same-day confidential appointments are available.
+      </p>
+
+      <div class="final-cta-buttons">
+        <button class="btn btn-primary" data-open-modal="appointment-modal" data-modal-intent="Book Appointment">
+          <span>Book Appointment</span>
+          <svg class="cta-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
     </div>
   </section>
 
@@ -490,7 +546,6 @@
             </svg>
             <div class="brand-text">
               <span class="brand-name">VITALIS</span>
-              <span class="brand-tagline" style="color: rgba(255,255,255,0.5);">UROLOGY • MEN'S HEALTH</span>
             </div>
           </a>
           <p class="footer-brand-desc">
@@ -547,7 +602,7 @@
       </div>
 
       <div class="footer-bottom">
-        <div>© 2026 VITALIS UROLOGY & MEN'S HEALTH. All rights reserved.</div>
+        <div>© 2026 VITALIS. All rights reserved.</div>
         <div class="footer-bottom-links">
           <a href="#" class="footer-link">Privacy Policy</a>
           <a href="#" class="footer-link">Terms of Service</a>
@@ -565,9 +620,9 @@
       </button>
 
       <div class="modal-header">
-        <div class="eyebrow">DISCREET BOOKING</div>
+        <div class="eyebrow" id="app-modal-eyebrow">DISCREET BOOKING</div>
         <h3 id="app-modal-title" class="modal-title">Request a Confidential Appointment</h3>
-        <p class="modal-description">
+        <p class="modal-description" id="app-modal-desc">
           Tell us a little about your preferred appointment and our clinic team will contact you directly to confirm.
         </p>
       </div>
@@ -672,6 +727,7 @@
     </div>
   </div>
 
+  <!-- Back to top button -->
   <button class="back-to-top-btn" aria-label="Back to top">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
   </button>

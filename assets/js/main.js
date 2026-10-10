@@ -121,6 +121,40 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  /* Populate Dynamic Appointment/Enquiry Modal */
+  function populateAppointmentModal(trigger) {
+    const intent = trigger.getAttribute('data-modal-intent') || 'Book Appointment';
+    const area = trigger.getAttribute('data-concern-area') || '';
+
+    const eyebrowEl = document.getElementById('app-modal-eyebrow');
+    const titleEl = document.getElementById('app-modal-title');
+    const descEl = document.getElementById('app-modal-desc');
+    const selectAreaEl = document.querySelector('#appointment-modal select.form-select');
+
+    if (intent === 'Enquire Now' || intent === 'Enquire' || intent === 'Quick Enquiry') {
+      if (eyebrowEl) eyebrowEl.textContent = 'CLINICAL ENQUIRY';
+      if (titleEl) titleEl.textContent = 'Make a Clinic Enquiry';
+      if (descEl) descEl.textContent = 'Submit your medical or service enquiry. Our specialist coordinator will get back to you confidentially.';
+    } else if (intent === 'Book Consultation' || intent === 'Consultation Enquiry') {
+      if (eyebrowEl) eyebrowEl.textContent = 'SPECIALIST CONSULTATION';
+      if (titleEl) titleEl.textContent = 'Book a Specialist Consultation';
+      if (descEl) descEl.textContent = 'Reserve an unhurried 30-45 minute consultation with a senior urology and men\'s health specialist.';
+    } else {
+      if (eyebrowEl) eyebrowEl.textContent = 'DISCREET BOOKING';
+      if (titleEl) titleEl.textContent = 'Request a Confidential Appointment';
+      if (descEl) descEl.textContent = 'Tell us a little about your preferred schedule and our clinic team will contact you directly to confirm.';
+    }
+
+    if (area && selectAreaEl) {
+      for (let option of selectAreaEl.options) {
+        if (option.value.toLowerCase().includes(area.toLowerCase())) {
+          option.selected = true;
+          break;
+        }
+      }
+    }
+  }
+
   // Attach triggers
   document.addEventListener('click', (e) => {
     const trigger = e.target.closest('[data-open-modal]');
@@ -128,8 +162,9 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       const modalTarget = trigger.getAttribute('data-open-modal');
       
-      // If trigger passes doctor or info data
-      if (trigger.hasAttribute('data-doctor-name')) {
+      if (modalTarget === 'appointment-modal') {
+        populateAppointmentModal(trigger);
+      } else if (trigger.hasAttribute('data-doctor-name')) {
         populateDoctorModal(trigger);
       } else if (trigger.hasAttribute('data-info-title')) {
         populateInfoModal(trigger);

@@ -15,6 +15,29 @@
 </head>
 <body>
 
+  <!-- Top Utility & Emergency Medical Notice Bar -->
+  <div class="site-top-bar">
+    <div class="container top-bar-container">
+      <div class="top-bar-left">
+        <span class="emergency-badge">URGENT CARE</span>
+        <span class="top-bar-text top-bar-alert-text">24/7 Acute Urology Helpline &amp; Same-Day Confidential Consultations</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="tel:+910000000000" class="top-bar-link" aria-label="Call Confidential Helpline">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Helpline: +91 00000 00000</span>
+        </a>
+        <span class="top-bar-divider">|</span>
+        <span class="top-bar-text top-bar-hours">Mon – Sat (9am – 6pm)</span>
+        <span class="top-bar-divider desktop-only">|</span>
+        <a href="#appointment-modal" class="top-bar-urgent-btn desktop-only" data-open-modal="appointment-modal" data-modal-intent="Book Appointment">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span>Book Urgent Visit</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
   <!-- ==========================================
        GLOBAL HEADER & NAVBAR
        ========================================== -->
@@ -29,7 +52,6 @@
         </svg>
         <div class="brand-text">
           <span class="brand-name">VITALIS</span>
-          <span class="brand-tagline">UROLOGY • MEN'S HEALTH</span>
         </div>
       </a>
 
@@ -49,8 +71,8 @@
       <div class="header-actions">
         <button class="control-btn theme-toggle-btn" aria-label="Toggle Theme"></button>
         <button class="control-btn rtl-toggle-btn" aria-label="Toggle Layout Direction">RTL</button>
-        <button class="btn btn-primary" data-open-modal="appointment-modal">
-          <span>Confidential Appointment</span>
+        <button class="btn btn-primary" data-open-modal="appointment-modal" data-modal-intent="Book Appointment">
+          <span>Book Appointment</span>
           <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </button>
         <button class="hamburger-btn" aria-label="Open Navigation Drawer">
@@ -105,7 +127,7 @@
        ========================================== -->
   <section class="hero-section" style="padding: 3.5rem 0; min-height: calc(100vh - var(--navbar-height)); display: flex; align-items: center;">
     <div class="hero-bg-wrapper">
-      <img src="assets/images/5.png" onerror="this.src='assets/images/clinic-reception.jpg'" alt="VITALIS Executive Clinic Lounge" class="hero-bg-img">
+      <img src="assets/images/clinic-reception.jpg" alt="VITALIS Executive Clinic Lounge" class="hero-bg-img">
     </div>
 
     <!-- Pulse Rings -->
@@ -197,7 +219,7 @@
       <div class="services-grid-explorer">
         <!-- Card 1 -->
         <div class="service-card-detailed reveal-on-scroll">
-          <img src="assets/images/6.png" onerror="this.src='assets/images/urology-care.jpg'" alt="Prostate Health Evaluation" class="service-card-img" loading="lazy">
+          <img src="assets/images/prostate-care.jpg" alt="Prostate Health Evaluation" class="service-card-img" loading="lazy">
           <div class="service-card-content">
             <h3>Prostate & Urinary Check</h3>
             <p>Comprehensive evaluation for urinary flow changes, nocturnal frequency, BPH assessment, and PSA blood testing review.</p>
@@ -207,7 +229,7 @@
 
         <!-- Card 2 -->
         <div class="service-card-detailed reveal-on-scroll">
-          <img src="assets/images/7.png" onerror="this.src='assets/images/fertility-care.jpg'" alt="Male Fertility Assessment" class="service-card-img" loading="lazy">
+          <img src="assets/images/fertility-care.jpg" alt="Male Fertility Assessment" class="service-card-img" loading="lazy">
           <div class="service-card-content">
             <h3>Male Fertility Assessment</h3>
             <p>Discreet diagnostic review, semen parameter interpretation, hormonal screening, and reproductive care guidance.</p>
@@ -217,7 +239,7 @@
 
         <!-- Card 3 -->
         <div class="service-card-detailed reveal-on-scroll">
-          <img src="assets/images/8.png" onerror="this.src='assets/images/mens-health.jpg'" alt="Men's Health & Vitality" class="service-card-img" loading="lazy">
+          <img src="assets/images/mens-health.jpg" alt="Men's Health & Vitality" class="service-card-img" loading="lazy">
           <div class="service-card-content">
             <h3>Men's Wellness & Vitality</h3>
             <p>Confidential doctor consultation addressing age-related health shifts, sexual health concerns, and energy optimization.</p>
@@ -602,7 +624,7 @@
   <!-- ==========================================
        HOME 2 SECTION 04 — SPECIALIST CLINICIANS
        ========================================== -->
-  <section style="padding: 6.5rem 0; background-color: var(--color-bg-card);">
+  <section style="padding: 6.5rem 0 7rem; background-color: var(--color-bg-card);">
     <div class="container">
       <div class="reveal-on-scroll" style="text-align: center; max-width: 720px; margin-inline: auto;">
         <div class="eyebrow">OUR SPECIALISTS</div>
@@ -630,7 +652,7 @@
         </div>
 
         <div class="doctor-card reveal-on-scroll">
-          <img src="assets/images/l2.png" alt="Dr. Rahul Sen" class="doctor-card-img" loading="lazy">
+          <img src="assets/images/doctor-rahul.jpg" alt="Dr. Rahul Sen" class="doctor-card-img" loading="lazy">
           <div class="doctor-card-info">
             <h3 class="doctor-name">Dr. Rahul Sen</h3>
             <div class="doctor-role">Urologist & Men's Health Specialist</div>
@@ -661,7 +683,16 @@
           </div>
         </div>
       </div>
+
+      <div style="text-align: center; margin-top: 3.5rem;">
+        <button class="btn btn-primary" data-open-modal="appointment-modal" data-modal-intent="Book Doctor Appointment">
+          <span>Book Doctor Appointment</span>
+          <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
     </div>
+  </section>
+
   <!-- ==========================================
        HOME 2 SECTION 04.5 — PATIENT REFLECTIONS & TESTIMONIALS
        ========================================== -->
@@ -693,6 +724,13 @@
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
               <span>100% Confidential Protocols</span>
             </div>
+          </div>
+
+          <div style="margin-top: 1.75rem;">
+            <button class="btn btn-primary" data-open-modal="appointment-modal" data-modal-intent="Request Confidential Visit">
+              <span>Request Confidential Visit</span>
+              <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
           </div>
         </div>
 
@@ -752,6 +790,26 @@
       </div>
     </div>
   </section>
+
+  <!-- ==========================================
+       HOME 2 SECTION 08 — CLOSING FINAL CTA
+       ========================================== -->
+  <section class="final-cta-section">
+    <div class="container final-cta-container reveal-on-scroll">
+      <div class="eyebrow" style="color: var(--color-secondary); margin-bottom: 0.75rem;">TAKE THE NEXT STEP</div>
+      <h2>Prioritize Your Urological & Men's Health Today.</h2>
+      <p>
+        Experience discreet, senior-level clinical care in a comfortable executive environment. Same-day confidential appointments are available.
+      </p>
+
+      <div class="final-cta-buttons">
+        <button class="btn btn-primary" data-open-modal="appointment-modal" data-modal-intent="Book Your Consultation">
+          <span>Book Your Consultation</span>
+          <svg class="cta-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
   </main>
 
   <!-- Global Footer & Modals -->
@@ -767,7 +825,6 @@
             </svg>
             <div class="brand-text">
               <span class="brand-name">VITALIS</span>
-              <span class="brand-tagline" style="color: rgba(255,255,255,0.5);">UROLOGY • MEN'S HEALTH</span>
             </div>
           </a>
           <p class="footer-brand-desc">
@@ -824,7 +881,7 @@
       </div>
 
       <div class="footer-bottom">
-        <div>© 2026 VITALIS UROLOGY & MEN'S HEALTH. All rights reserved.</div>
+        <div>© 2026 VITALIS. All rights reserved.</div>
         <div class="footer-bottom-links">
           <a href="#" class="footer-link">Privacy Policy</a>
           <a href="#" class="footer-link">Terms of Service</a>
